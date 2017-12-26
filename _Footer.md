@@ -1,0 +1,1 @@
+[tca9548a](https://learn.adafruit.com/adafruit-tca9548a-1-to-8-i2c-multiplexer-breakout/wiring-and-test)
